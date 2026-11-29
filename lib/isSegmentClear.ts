@@ -39,8 +39,7 @@ export function isSegmentClear(query: SegmentClearanceQuery): boolean {
     input.minViaEdgeToPadEdgeClearance ?? 0,
     input.minTraceToHoleEdgeClearance ?? 0,
   )
-  const margin =
-    radius + Math.max(clearance, input.minBoardEdgeClearance ?? 0)
+  const margin = radius + Math.max(clearance, input.minBoardEdgeClearance ?? 0)
   const bounds = input.bounds
   for (const p of [a, b]) {
     if (
